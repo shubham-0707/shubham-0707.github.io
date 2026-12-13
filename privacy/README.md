@@ -7,6 +7,7 @@ One self-contained HTML file per product. Each file is copied as-is into the bui
 | Product | File | Live URL |
 |---|---|---|
 | YTPlay | `ytplay.html` | https://shubham-0707.github.io/privacy/ytplay.html |
+| MobileDevInterviewPrep | `mobiledevinterviewprep.html` | https://shubham-0707.github.io/privacy/mobiledevinterviewprep.html |
 
 ## Adding a product
 
